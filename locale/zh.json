@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "项目进度工作台",
+    "description": "按项目追踪多个仓库；手动抓取所需分支，逐仓库列出本周提交，并用 DeepSeek 对照 diff 和代码证据分析功能闭环、修复、假数据接口与管理风险。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

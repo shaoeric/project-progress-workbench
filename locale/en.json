@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Project progress workbench",
+    "description": "Track projects across repositories, fetch each tracked branch on demand, list this week's commits per repository, and use DeepSeek to review diffs for completed features, fixes, stub APIs, and delivery risk.",
+    "detail": "docs/DETAIL.en.md"
+  }
+}

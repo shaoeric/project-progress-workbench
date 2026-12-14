@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Project progress workbench">
+  <rect x="5" y="9" width="54" height="46" rx="12" fill="#14324a"/>
+  <path d="M16 44V27M27 44V20M38 44V31M49 44V24" fill="none" stroke="#71d5c3" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="49" cy="24" r="4.5" fill="#ffca67"/>
+  <path d="M13 49h38" stroke="#c7dbe9" stroke-width="2.5" stroke-linecap="round" opacity=".65"/>
+</svg>

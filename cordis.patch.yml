@@ -1,0 +1,14 @@
+- insert:
+    - id: project-progress-workbench
+      name: '@local/project-progress-workbench'
+      config:
+        timezone: Asia/Shanghai
+        deepseekBaseUrl: https://api.deepseek.com
+        deepseekModel: deepseek-chat
+        maxChunksPerRepo: 200
+        maxFilePatchChars: 4000000
+        maxAnalyzedFiles: 500
+        maxChunkChars: 70000
+        maxCommits: 500
+        requestTimeoutMs: 120000
+        fetchTimeoutMs: 90000
